@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+node_modules/
+.angular/
+build/
+.dart_tool/
+.flutter-plugins*
+.idea/
+.vscode/
+coverage/
+dist/
+*.log
+/work/
+/outputs/
+/design/stitch-reference/

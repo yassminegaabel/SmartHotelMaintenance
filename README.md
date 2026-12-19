@@ -7,7 +7,7 @@ Plateforme de GMAO hôtelière : interface Web Angular, application mobile Flutt
 - `backend/` — API FastAPI et accès aux données SQLAlchemy
 - `frontend/` — application Web Angular et première maquette de dashboard
 - `mobile/` — application Flutter avec un premier accueil technicien
-- `design/stitch-reference/` — maquettes Stitch fournies comme référence visuelle
+- `design/smart_hotel_maintenance_design_system.md` — tokens et règles visuelles Stitch
 - `docker-compose.yml` — API et base PostgreSQL pour le développement local
 
 ## Démarrer l’API en local
@@ -54,5 +54,4 @@ Docker doit être installé pour utiliser cette option. Pour une première prise
 
 ## Premier incrément
 
-Le premier incrément met en place la structure du dépôt, la configuration FastAPI, la connexion SQLAlchemy, un endpoint de santé, le dashboard Web Stitch et l’accueil technicien mobile avec données d’exemple. Les modules métier et la connexion réelle à l’API seront ajoutés ensuite par sprint.
-
+Le premier incrément met en place la structure du dépôt, la configuration FastAPI, la connexion SQLAlchemy, un endpoint de santé, le dashboard Web Stitch et l’accueil technicien mobile avec données d’exemple. Les maquettes HTML Stitch brutes sont conservées localement dans `design/stitch-reference/` ; le dépôt suit seulement leur système de design. Les modules métier et la connexion réelle à l’API seront ajoutés ensuite par sprint.
